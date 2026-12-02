@@ -17,13 +17,12 @@ A lightweight command-line tool for reading Bible verses directly in your termin
     │                    TERMINAL BIBLE                       │
     ╰─────────────────────────────────────────────────────────╯
 
-    ❝ ISAIAH 40 31                                         NKJV
+    ❝ JOHN 3 16                                            NKJV
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-      1: But those who wait for Yahweh will renew their
-         strength. They will mount up with wings like
-         eagles. They will run, and not be weary. They
-         will walk, and not faint.
+      1: For God so loved the world, that he gave his one
+         and only Son, that whoever believes in him
+         should not perish, but have eternal life.
 
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 <!-- DAILY_VERSE_END -->
